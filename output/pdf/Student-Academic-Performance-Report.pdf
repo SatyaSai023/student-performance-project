@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [147 542 472 555] /Border [0 0 0] /A << /S /URI /URI (https://archive.ics.uci.edu/static/public/320/student+performance.zip) >> >>] >>
+endobj
+7 0 obj
+<< /Length 2587 >>
+stream
+BT /F1 20 Tf 0.06 0.28 0.39 rg 1 0 0 1 224.1 750 Tm (ASSIGNMENT - 1) Tj ET
+BT /F1 19 Tf 0.06 0.28 0.39 rg 1 0 0 1 103.9 720 Tm (Build An End-To-End ML Workflow In Snowflake) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 318.9 689 Tm (Name ______________________________) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 323.0 669 Tm (Roll No. ___________________________) Tj ET
+BT /F2 12 Tf 0.75 0 0 rg 1 0 0 1 241.2 649 Tm (Brief Summary Report) Tj ET
+0.75 0 0 RG 241.22000000000003 647 m 353.78 647 l S
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 624 Tm (Project Title) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 152.3 624 Tm (Student Academic Performance Prediction Using Machine Learning) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 152.3 608 Tm (and Snowflake) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 587 Tm (Dataset Name) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 152.0 587 Tm (UCI Student Performance Dataset \(Mathematics\)) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 566 Tm (Dataset Source) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 163.7 566 Tm (UCI Machine Learning Repository) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 545 Tm (Dataset URL) Tj ET
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 148.2 545 Tm (https://archive.ics.uci.edu/static/public/320/student+performance.zip) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 524 Tm (ML Type) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 126.9 524 Tm (Regression) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 503 Tm (GitHub Link) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 141.6 503 Tm (Pending publication) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 482 Tm (App Link) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 125.7 482 Tm (Pending Streamlit deployment) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 461 Tm (LinkedIn Post Link) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 177.3 461 Tm (Pending publication) Tj ET
+0.95 0.97 0.98 rg 0.72 0.80 0.83 RG 72 369 451 71 re B
+BT /F2 12 Tf 0.06 0.28 0.39 rg 1 0 0 1 166.0 423 Tm (UCI dataset  >  Preprocessing  >  Model comparison) Tj ET
+BT /F2 12 Tf 0.06 0.28 0.39 rg 1 0 0 1 295.9 406 Tm (|) Tj ET
+BT /F2 12 Tf 0.06 0.28 0.39 rg 1 0 0 1 140.1 389 Tm (Snowflake Model Registry  <  Selected model  >  Streamlit app) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 72.0 356 Tm (Figure 1. Student grade prediction workflow.) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 333 Tm (The project estimates a student's final mathematics grade after the second grading) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 317 Tm (period. The dataset contains 395 mathematics records from two Portuguese) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 301 Tm (secondary schools. The prediction target is G3, the final grade on a 0 to 20 scale.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5038 >>
+stream
+BT /F2 14 Tf 0.06 0.28 0.39 rg 1 0 0 1 72.0 770 Tm (Data Preparation and Model Training) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 747 Tm (The selected inputs are first-period grade \(G1\), second-period grade \(G2\), weekly) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 731 Tm (study time, previous class failures, school support, family support, and paid classes.) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 715 Tm (The training script checks for missing values in those fields and reserves 20% of the) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 699 Tm (records for testing. It fits the categorical encoder inside each training fold.) Tj ET
+0.95 0.97 0.98 rg 0.72 0.80 0.83 RG 72 498 451 176 re B
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 657 Tm (preprocess = ColumnTransformer\([) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 645 Tm (    \("numeric", "passthrough", NUMERIC\),) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 633 Tm (    \("categorical", OneHotEncoder\() Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 621 Tm (        handle_unknown="ignore", sparse_output=False) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 609 Tm (    \), CATEGORICAL\),) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 597 Tm (]\)) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 585 Tm () Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 573 Tm (folds = KFold\(n_splits=5, shuffle=True, random_state=42\)) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 561 Tm (pipeline = make_pipeline\(clone\(preprocess\), estimator\)) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 549 Tm (scores = cross_validate\() Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 537 Tm (    pipeline, X_train, y_train, cv=folds,) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 525 Tm (    scoring=scoring, error_score="raise",) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 513 Tm (\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 72.0 485 Tm (Figure 2. Preprocessing and cross-validation excerpt adapted from train.py.) Tj ET
+BT /F2 14 Tf 0.06 0.28 0.39 rg 1 0 0 1 72.0 462 Tm (Model Comparison) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 439 Tm (Four regressors use the same five folds. Mean validation RMSE determines the) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 423 Tm (winner. The selected pipeline is fitted on the full training partition and evaluated on) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 407 Tm (the held-out test partition.) Tj ET
+0.91 0.95 0.96 rg 72 376 451 22 re f
+0.74 0.80 0.82 RG 0.55 w 72 376 221 22 re S
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 79.0 382 Tm (Regression model) Tj ET
+0.74 0.80 0.82 RG 0.55 w 293 376 77 22 re S
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 300.0 382 Tm (MAE) Tj ET
+0.74 0.80 0.82 RG 0.55 w 370 376 77 22 re S
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 377.0 382 Tm (RMSE) Tj ET
+0.74 0.80 0.82 RG 0.55 w 447 376 76 22 re S
+BT /F2 11 Tf 0 0 0 rg 1 0 0 1 454.0 382 Tm (R-squared) Tj ET
+1 1 1 rg 72 354 451 22 re f
+0.74 0.80 0.82 RG 0.55 w 72 354 221 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 79.0 360 Tm (Linear Regression) Tj ET
+0.74 0.80 0.82 RG 0.55 w 293 354 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 300.0 360 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 370 354 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 377.0 360 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 447 354 76 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 454.0 360 Tm (Pending) Tj ET
+1 1 1 rg 72 332 451 22 re f
+0.74 0.80 0.82 RG 0.55 w 72 332 221 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 79.0 338 Tm (Decision Tree Regressor) Tj ET
+0.74 0.80 0.82 RG 0.55 w 293 332 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 300.0 338 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 370 332 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 377.0 338 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 447 332 76 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 454.0 338 Tm (Pending) Tj ET
+1 1 1 rg 72 310 451 22 re f
+0.74 0.80 0.82 RG 0.55 w 72 310 221 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 79.0 316 Tm (Random Forest Regressor) Tj ET
+0.74 0.80 0.82 RG 0.55 w 293 310 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 300.0 316 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 370 310 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 377.0 316 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 447 310 76 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 454.0 316 Tm (Pending) Tj ET
+1 1 1 rg 72 288 451 22 re f
+0.74 0.80 0.82 RG 0.55 w 72 288 221 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 79.0 294 Tm (XGBoost Regressor) Tj ET
+0.74 0.80 0.82 RG 0.55 w 293 288 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 300.0 294 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 370 288 77 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 377.0 294 Tm (Pending) Tj ET
+0.74 0.80 0.82 RG 0.55 w 447 288 76 22 re S
+BT /F1 11 Tf 0 0 0 rg 1 0 0 1 454.0 294 Tm (Pending) Tj ET
+BT /F2 12 Tf 0 0 0 rg 1 0 0 1 72.0 259 Tm (Best Performing Model) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 200.9 259 Tm (Pending training and evaluation.) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 238 Tm (Running train.py generates the validation comparison, the selected model's test) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 222 Tm (results, and plots of final grades against earlier grades, study time, and prior) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 206 Tm (failures.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2458 >>
+stream
+BT /F2 14 Tf 0.06 0.28 0.39 rg 1 0 0 1 72.0 770 Tm (Snowflake Model Registry and Streamlit) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 747 Tm (The included registration script uses a configured Snowflake connection to log the) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 731 Tm (fitted pipeline, an example input, and the held-out metrics. The model name is) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 715 Tm (STUDENT_GRADE_PREDICTOR. Registration requires running the script against a) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 699 Tm (Snowflake account.) Tj ET
+0.95 0.97 0.98 rg 0.72 0.80 0.83 RG 72 558 451 116 re B
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 657 Tm (registered = registry.log_model\() Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 645 Tm (    bundle["pipeline"],) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 633 Tm (    model_name="STUDENT_GRADE_PREDICTOR",) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 621 Tm (    version_name=args.version,) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 609 Tm (    sample_input_data=bundle["sample"],) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 597 Tm (    metrics=report["test_metrics"],) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 585 Tm (    conda_dependencies=dependencies,) Tj ET
+BT /F3 9 Tf 0 0 0 rg 1 0 0 1 84.0 573 Tm (\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 1 0 0 1 72.0 545 Tm (Figure 3. Model registration excerpt adapted from register_snowflake.py.) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 522 Tm (The Streamlit app collects the seven model inputs and displays the estimated final) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 506 Tm (grade out of 20. It can load the saved pipeline or train from the UCI dataset on first) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 490 Tm (use. Online deployment is pending.) Tj ET
+BT /F2 14 Tf 0.06 0.28 0.39 rg 1 0 0 1 72.0 465 Tm (Conclusion) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 442 Tm (This project implements a reproducible workflow for comparing four regressors and) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 426 Tm (serving a final-grade prediction. Because the model uses first- and second-period) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 410 Tm (grades, its intended use is prediction after the second grading period. The dataset) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 394 Tm (represents two schools. Performance on students from other schools would need) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 72.0 378 Tm (separate evaluation.) Tj ET
+BT /F1 12 Tf 0 0 0 rg 1 0 0 1 270.5 344 Tm (---End---) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000200 00000 n 
+0000000271 00000 n 
+0000000339 00000 n 
+0000000663 00000 n 
+0000003301 00000 n 
+0000003447 00000 n 
+0000008536 00000 n 
+0000008684 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+11194
+%%EOF

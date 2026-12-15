@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Student Academic Performance Prediction</title>
+<style>
+@page{size:A4;margin:25mm} *{box-sizing:border-box} body{margin:0;color:#111;font:12pt/1.37 "Times New Roman",serif} section+section{break-before:page} header{text-align:center;color:#104762;font-size:20pt;line-height:1.25;padding-top:7mm} header div+div{margin-top:3mm} .identity{text-align:right;margin:4mm 0} .identity p{margin:2mm 0} h1{text-align:center;font-size:12pt;color:#c00000;text-decoration:underline;margin:4mm 0} p{margin:0 0 3.5mm} a{color:#2f677c} h2{font-size:13pt;margin:0 0 3mm;color:#104762} figure{margin:5mm 0 7mm;break-inside:avoid} figcaption{font-size:10.5pt;margin-top:2mm} .flow{border:1px solid #9db9c4;background:#eff6f8;text-align:center;padding:7mm 3mm;color:#104762;font-weight:bold} pre{background:#f4f7f8;border:1px solid #c6d7df;padding:4mm;font:9pt/1.45 Consolas,monospace;margin:0;white-space:pre-wrap} .prose{text-align:justify} table{width:100%;border-collapse:collapse;margin:3mm 0 5mm} th,td{text-align:left;padding:1.5mm 2.5mm;border:1px solid #bbcbd1;font-size:11pt} th{background:#eef4f6} .end{text-align:center;margin-top:7mm}
+</style>
+<section>
+<header><div>ASSIGNMENT - 1</div><div>Build An End-To-End ML Workflow In Snowflake</div></header>
+<div class="identity"><p>Name ______________________________</p><p>Roll No. ___________________________</p></div>
+<h1>Brief Summary Report</h1>
+<p><b>Project Title</b> &nbsp; Student Academic Performance Prediction Using Machine Learning and Snowflake</p>
+<p><b>Dataset Name</b> &nbsp; UCI Student Performance Dataset (Mathematics)</p>
+<p><b>Dataset Source</b> &nbsp; UCI Machine Learning Repository</p>
+<p><b>Dataset URL</b> &nbsp; <a href="https://archive.ics.uci.edu/dataset/320/student-performance">https://archive.ics.uci.edu/dataset/320/student-performance</a></p>
+<p><b>ML Type</b> &nbsp; Regression</p>
+<p><b>GitHub Link</b> &nbsp; Pending publication</p>
+<p><b>App Link</b> &nbsp; Pending Streamlit deployment</p>
+<p><b>LinkedIn Post Link</b> &nbsp; Pending publication</p>
+<figure><div class="flow">UCI dataset &rarr; Preprocessing &rarr; Model comparison<br> &darr;<br> Snowflake Model Registry &larr; Selected model &rarr; Streamlit app</div><figcaption>Figure 1. Student grade prediction workflow.</figcaption></figure>
+<p class="prose">The project estimates a student's final mathematics grade after the second grading period. The dataset contains 395 mathematics records from two Portuguese secondary schools. The prediction target is <b>G3</b>, the final grade on a 0 to 20 scale.</p>
+</section>
+<section>
+<h2>Data Preparation and Model Training</h2>
+<p class="prose">The selected inputs are first-period grade (G1), second-period grade (G2), weekly study time, previous class failures, school support, family support, and paid classes. The training script checks for missing values in those fields and reserves 20% of the records for testing. It fits the categorical encoder inside each training fold.</p>
+<figure><pre>preprocess = ColumnTransformer([
+    ("numeric", "passthrough", NUMERIC),
+    ("categorical", OneHotEncoder(
+        handle_unknown="ignore", sparse_output=False
+    ), CATEGORICAL),
+])
+
+folds = KFold(n_splits=5, shuffle=True, random_state=42)
+pipeline = make_pipeline(clone(preprocess), estimator)
+scores = cross_validate(
+    pipeline, X_train, y_train, cv=folds,
+    scoring=scoring, error_score="raise",
+)</pre><figcaption>Figure 2. Preprocessing and cross-validation excerpt adapted from train.py.</figcaption></figure>
+<h2>Model Comparison</h2>
+<p class="prose">Four regressors use the same five folds. Mean validation RMSE determines the winner. The selected pipeline is fitted on the full training partition and evaluated on the held-out test partition.</p>
+<table><thead><tr><th>Regression model</th><th>MAE</th><th>RMSE</th><th>R&sup2;</th></tr></thead><tbody>
+<tr><td>Linear Regression</td><td>Pending</td><td>Pending</td><td>Pending</td></tr>
+<tr><td>Decision Tree Regressor</td><td>Pending</td><td>Pending</td><td>Pending</td></tr>
+<tr><td>Random Forest Regressor</td><td>Pending</td><td>Pending</td><td>Pending</td></tr>
+<tr><td>XGBoost Regressor</td><td>Pending</td><td>Pending</td><td>Pending</td></tr>
+</tbody></table>
+<p><b>Best Performing Model</b> &nbsp; Pending training and evaluation.</p>
+<p class="prose">Running <code>train.py</code> generates the validation comparison, the selected model's test results, and plots of final grades against earlier grades, study time, and prior failures.</p>
+</section>
+<section>
+<h2>Snowflake Model Registry and Streamlit</h2>
+<p class="prose">The included registration script uses a configured Snowflake connection to log the fitted pipeline, an example input, and the held-out metrics. The model name is <b>STUDENT_GRADE_PREDICTOR</b>. Registration requires running the script against a Snowflake account.</p>
+<figure><pre>registered = registry.log_model(
+    bundle["pipeline"],
+    model_name="STUDENT_GRADE_PREDICTOR",
+    version_name=args.version,
+    sample_input_data=bundle["sample"],
+    metrics=report["test_metrics"],
+    conda_dependencies=dependencies,
+)</pre><figcaption>Figure 3. Model registration excerpt adapted from register_snowflake.py.</figcaption></figure>
+<p class="prose">The Streamlit app collects the seven model inputs and displays the estimated final grade out of 20. It can load the saved pipeline or train from the UCI dataset on first use. Online deployment is pending.</p>
+<h2>Conclusion</h2>
+<p class="prose">This project implements a reproducible workflow for comparing four regressors and serving a final-grade prediction. Because the model uses first- and second-period grades, its intended use is prediction after the second grading period. The dataset represents two schools. Performance on students from other schools would need separate evaluation.</p>
+<p class="end">---End---</p>
+</section></html>
